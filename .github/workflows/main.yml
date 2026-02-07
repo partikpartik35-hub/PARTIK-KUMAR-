@@ -1,0 +1,25 @@
+IP : 20.40.40.26
+Host : rex.jubairsensei.site
+Slowdns Host : c1gw8zr.dnstt.me
+Location : Pune
+OpenSSH Port : 443, 80, 22
+UdpSSH Port : 1-65535
+DNS Port : 443, 53, 22
+Dropbear Port : 443, 109
+SSH WS Port : 80
+SSH SSL WS Port : 443
+SSL/TLS Port : 443
+OVPN SSL Port : 443
+OVPN TCP Port : 1194
+OVPN UDP Port : 2200
+IP LIMIT : 400
+BadVPN UDP : 7100, 7300, 7300
+SlowDns Public Key: 1b978d137bf44bf06afa60bdd0eed9daee97e9267e28b309b50d7a855bdf662f
+───────────────────────────
+WSS Payload : GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf][crlf]
+───────────────────────────
+OpenVPN Link : https://rex.jubairsensei.site:81/allovpn.zip
+───────────────────────────
+Save Account Link: https://rex.jubairsensei.site:81/ssh-rahulxstore.txt
+───────────────────────────
+Expiration : Jan 17, 2026
